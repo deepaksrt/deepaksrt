@@ -1,22 +1,22 @@
-<!-- ================= HEADER ================= -->
+<!-- =============== ANIMATED HEADER =============== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Deepak%20Singh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20AWS%20%7C%20Linux%20%7C%20Docker&descAlignY=60&descSize=17" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,45:00D4FF,100:00FFA3&height=210&section=header&text=DEEPAK%20SINGH&fontSize=65&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=DEVOPS%20ENGINEER%20%7C%20CLOUD%20%7C%20AUTOMATION&descSize=17&descAlignY=60&descColor=ffffff"/>
 
-# 👋 Hello, I'm Deepak Singh
+<br/>
 
-### DevOps Engineer | AWS | Linux | Docker
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=23&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Deepak+Singh+%F0%9F%91%8B;DevOps+%7C+AWS+%7C+Linux+%7C+Docker;Building+%E2%80%A2+Automating+%E2%80%A2+Deploying" />
 
-**Building • Automating • Deploying • Learning**
+<br/>
 
-<a href="https://github.com/deepaksrt">
-  <img src="https://komarev.com/ghpvc/?username=deepaksrt&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" />
-</a>
+<img src="https://komarev.com/ghpvc/?username=deepaksrt&label=PROFILE%20VISITORS&color=00D4FF&style=for-the-badge"/>
 
 </div>
 
 ---
+
+<!-- =============== ABOUT ME =============== -->
 
 ## 🚀 About Me
 
@@ -30,43 +30,61 @@
 
 ---
 
-## 🛠️ Tech Stack & Tools
+<!-- =============== TECH STACK =============== -->
+
+## 🛠️ Tech Stack & Technologies
 
 ### ☁️ Cloud & Infrastructure
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github" />
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,ubuntu,terraform&theme=dark"/>
+
+</div>
 
 ### ⚙️ DevOps & Automation
 
-<p>
-<img src="https://skillicons.dev/icons?i=jenkins,terraform,kubernetes,bash,python" />
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=jenkins,kubernetes,git,github,bash,python&theme=dark"/>
+
+</div>
 
 ### 🌐 Networking & Monitoring
 
-<p>
-<img src="https://skillicons.dev/icons?i=nginx,prometheus,grafana" />
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nginx,prometheus,grafana&theme=dark"/>
+
+</div>
 
 ---
+
+<!-- =============== LEARNING =============== -->
 
 ## 📚 Currently Learning
 
-- AWS Cloud Services
-- Docker & Kubernetes
-- Jenkins & CI/CD
-- Terraform (Infrastructure as Code)
-- Linux Administration
-- Shell Scripting & Automation
-- Cloud Networking
+<div align="center">
+
+| Technology | Focus |
+|:---|:---|
+| ☁️ AWS | Cloud Infrastructure |
+| 🐳 Docker | Containerization |
+| ☸️ Kubernetes | Container Orchestration |
+| ⚙️ Jenkins | CI/CD Automation |
+| 🏗️ Terraform | Infrastructure as Code |
+| 🐧 Linux | System Administration |
+| 🌐 Networking | Cloud Networking |
+
+</div>
 
 ---
 
+<!-- =============== EXPERIENCE =============== -->
+
 ## 💼 Professional Experience
 
-**Streaming Operations & Infrastructure**
+### 📡 Streaming Operations & Infrastructure
 
 - Working with live streaming delivery workflows.
 - Understanding SRT, HLS, RTMP and UDP protocols.
@@ -76,69 +94,79 @@
 
 ---
 
+<!-- =============== PROJECTS =============== -->
+
 ## 🚀 Featured Projects
 
-<!-- Add your actual GitHub project links here -->
+<div align="center">
 
 | Project | Description |
-|---|---|
-| 🐳 Docker Projects | Containerization and deployment |
-| ☁️ AWS Projects | Cloud infrastructure practice |
-| ⚙️ CI/CD Pipeline | Build and deployment automation |
-| 🐧 Linux Automation | Shell scripting and administration |
+|:---|:---|
+| 🐳 Docker Projects | Containerization & Deployment |
+| ☁️ AWS Projects | Cloud Infrastructure |
+| ⚙️ CI/CD Pipeline | Build & Deployment Automation |
+| 🐧 Linux Automation | Shell Scripting & Administration |
+
+</div>
 
 *More hands-on projects coming soon!*
 
 ---
 
-## 📊 GitHub Statistics
+<!-- =============== GITHUB STATS =============== -->
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=deepaksrt&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=deepaksrt&show_icons=true&theme=tokyonight&hide_border=true&title_color=00D4FF&icon_color=00FFA3&count_private=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepaksrt&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepaksrt&layout=compact&theme=tokyonight&hide_border=true&title_color=00D4FF"/>
 
-<br/>
+<br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=deepaksrt&theme=tokyonight&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=deepaksrt&theme=tokyonight&hide_border=true&ring=00D4FF&fire=00FFA3&currStreakLabel=00D4FF"/>
 
 </div>
 
 ---
+
+<!-- =============== CONTRIBUTIONS =============== -->
 
 ## 🐍 Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/deepaksrt/deepaksrt/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
+<img src="https://raw.githubusercontent.com/deepaksrt/deepaksrt/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
 ---
+
+<!-- =============== CONNECT =============== -->
 
 ## 🤝 Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/deepaksrt">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF"/>
 </a>
 
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D4FF"/>
 </a>
 
 </div>
 
 ---
 
+<!-- =============== FOOTER =============== -->
+
 <div align="center">
 
-### 💡 Keep Learning. Keep Building. Keep Growing.
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=3000&pause=1200&color=00FFA3&center=true&vCenter=true&width=550&lines=Keep+Learning+%E2%9A%A1+Keep+Building;Automate+Everything+%F0%9F%9A%80;Thanks+for+Visiting+My+Profile!"/>
 
-**Thanks for visiting my profile!** ⭐
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFA3,50:00D4FF,100:090979&height=130&section=footer&animation=twinkling"/>
 
 </div>
