@@ -2,51 +2,19 @@
 \<!--              DEEPAK SINGH - PROFILE              -->\
 \<!-- ================================================= -->
 
-
-
 \<div align="center">
 
-
-
 \<!-- ANIMATED HEADER -->
-
-
-
 \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0077B6,100:00D4FF&height=220&section=header&text=DEEPAK%20SINGH&fontSize=65&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=OTT%20HUB%20ENGINEER%20%7C%20DIGITAL%20STREAMING&descSize=18&descAlignY=60&descColor=ffffff](https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:0077B6,100:00D4FF\&height=220\&section=header\&text=DEEPAK%20SINGH\&fontSize=65\&fontColor=ffffff\&fontAlignY=38\&animation=twinkling\&desc=OTT%20HUB%20ENGINEER%20%7C%20DIGITAL%20STREAMING\&descSize=18\&descAlignY=60\&descColor=ffffff)"/>
-
-
-
 \<br/>
-
-
-
 \<!-- TYPING ANIMATION -->
-
-
-
 \<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=700\&size=22\&duration=3000\&pause=1000\&color=00D4FF\&center=true\&vCenter=true\&width=750\&lines=Hello%2C+I)'m+Deepak+Singh+%F0%9F%91%8B;OTT+Hub+Engineer+%7C+Digital+Streaming;Networking+%7C+AWS+%7C+Linux;DevOps+%7C+Docker+%7C+Cloud+Computing;Building+%E2%80%A2+Automating+%E2%80%A2+Learning" />
-
-
-
 \<br/>\<br/>
-
-
-
 \<img src="[https://komarev.com/ghpvc/?username=deepaksrt&label=PROFILE%20VISITORS&color=00D4FF&style=for-the-badge](https://komarev.com/ghpvc/?username=deepaksrt\&label=PROFILE%20VISITORS\&color=00D4FF\&style=for-the-badge)"/>
-
-
-
 \</div>
 
-
-
 \---
-
-
-
 \<!-- ABOUT ME -->
-
-
 
 \## 🚀 ABOUT ME
 
@@ -310,40 +278,12 @@ Hello! I'm \*\*Deepak Singh\*\*, currently working as an \*\*OTT Hub Engineer\*\
 
 
 \</div>
-
-
-
 \---
-
-
-
 \<!-- FOOTER -->
-
-
-
 \<div align="center">
-
-
-
 \<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=3000&pause=1200&color=00FFA3&center=true&vCenter=true&width=600&lines=Keep+Learning+%E2%9A%A1+Keep+Building;Turning+Ideas+Into+Infrastructure;Thanks+For+Visiting+My+Profile](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=600\&size=18\&duration=3000\&pause=1200\&color=00FFA3\&center=true\&vCenter=true\&width=600\&lines=Keep+Learning+%E2%9A%A1+Keep+Building;Turning+Ideas+Into+Infrastructure;Thanks+For+Visiting+My+Profile)!" />
-
-
-
 \<br/>
-
-
-
 \### 💻 Learn • Build • Automate • Grow
-
-
-
 \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:00FFA3,50:0077B6,100:090979&height=130&section=footer&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:00FFA3,50:0077B6,100:090979\&height=130\&section=footer\&animation=twinkling)"/>
-
-
-
 \</div>
-
-
-
 \<!-- END OF PROFILE -->\
-this is md code in github ,this is md file modify this ,where aws ,linux,docker,kubernetes,terrafom,grafana,ci/cd jenkins, logo pop up animation below my name in front and also made this code attractive
