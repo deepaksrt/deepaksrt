@@ -1,45 +1,46 @@
-<!-- ================================================= -->
-<!--              DEEPAK SINGH - PROFILE              -->
-<!-- ================================================= -->
+```markdown
+<!-- ===================================================== -->
+<!--                  DEEPAK SINGH                         -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<!-- ANIMATED HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0077B6,100:00D4FF&height=230&section=header&text=DEEPAK%20SINGH&fontSize=65&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=OTT%20HUB%20ENGINEER%20%7C%20CLOUD%20%26%20DEVOPS%20ENTHUSIAST&descSize=16&descAlignY=60&descColor=ffffff"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0077B6,100:00D4FF&height=220&section=header&text=DEEPAK%20SINGH&fontSize=65&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=OTT%20HUB%20ENGINEER%20%7C%20DIGITAL%20STREAMING&descSize=18&descAlignY=60&descColor=ffffff"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=850&lines=OTT+Hub+Engineer+%F0%9F%93%A1;AWS+%7C+Linux+%7C+Docker+%7C+Kubernetes;Terraform+%7C+Jenkins+%7C+Grafana;Cloud+Infrastructure+%26+DevOps;Learn+%E2%80%A2+Build+%E2%80%A2+Automate+%E2%80%A2+Grow" />
 
 <br/>
 
-<!-- TYPING ANIMATION -->
+### ⚡ TECHNOLOGIES & TOOLS
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Hello%2C+I'm+Deepak+Singh+%F0%9F%91%8B;OTT+Hub+Engineer+%7C+Digital+Streaming;Networking+%7C+AWS+%7C+Linux;DevOps+%7C+Docker+%7C+Cloud+Computing;Building+%E2%80%A2+Automating+%E2%80%A2+Learning" />
+<img src="https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,terraform,jenkins,grafana,git,github,bash,python&theme=dark&perline=6" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=deepaksrt&label=PROFILE%20VISITORS&color=00D4FF&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=deepaksrt&label=PROFILE%20VIEWS&color=00D4FF&style=for-the-badge"/>
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
+## 👨‍💻 ABOUT ME
 
-## 🚀 ABOUT ME
+Hello! I'm **Deepak Singh**, an Electronics & Communication Engineering graduate currently working as an **OTT Hub Engineer** in the Digital Streaming domain.
 
-Hello! I'm **Deepak Singh**, currently working as an **OTT Hub Engineer** in the Digital Streaming domain.
+I'm interested in Cloud Infrastructure, DevOps, Networking and Automation.
 
-- 📡 Working in OTT & Digital Streaming Operations.
-- 🎥 Handling live streaming and content delivery workflows.
-- 🌐 Working with SRT, HLS, RTMP and UDP protocols.
-- ☁️ Exploring AWS Cloud and infrastructure technologies.
-- 🐧 Working with Linux and Networking fundamentals.
-- 🐳 Learning Docker and Containerization.
-- ⚙️ Exploring DevOps, CI/CD and Automation.
-- 🎯 Aspiring to grow into Cloud & DevOps Engineering.
+- 📡 Working in OTT and Digital Streaming Operations.
+- 🎥 Learning live streaming and content delivery workflows.
+- 🌐 Exploring SRT, HLS, RTMP and UDP protocols.
+- ☁️ Learning AWS Cloud and Infrastructure.
+- 🐧 Practicing Linux and Networking.
+- 🐳 Exploring Docker and Kubernetes.
+- ⚙️ Learning CI/CD pipelines with Jenkins.
+- 🏗️ Exploring Infrastructure as Code using Terraform.
+- 📊 Learning monitoring and visualization with Grafana.
+- 🎯 Working towards becoming a Cloud & DevOps Engineer.
 
 ---
-
-<!-- PROFESSIONAL EXPERIENCE -->
 
 ## 💼 PROFESSIONAL EXPERIENCE
 
@@ -47,18 +48,15 @@ Hello! I'm **Deepak Singh**, currently working as an **OTT Hub Engineer** in the
 
 **Current Role**
 
-- Managing OTT and digital streaming operations.
-- Handling live content delivery workflows.
-- Working with SRT, HLS, RTMP and UDP streaming protocols.
-- Monitoring live feeds and troubleshooting streaming issues.
-- Working with AWS Elemental and CloudFront workflows.
-- Troubleshooting network connectivity and stream delivery.
+- Working with OTT and digital streaming operations.
+- Monitoring live feeds and streaming services.
+- Learning and troubleshooting SRT, HLS, RTMP and UDP workflows.
+- Understanding content delivery and network connectivity.
+- Working with streaming infrastructure and monitoring tools.
 - Coordinating with clients and internal technical teams.
-- Monitoring infrastructure and services using Zabbix.
+- Exploring AWS Elemental and CloudFront workflows.
 
 ---
-
-<!-- TECH STACK -->
 
 ## 🛠️ TECH STACK & TECHNOLOGIES
 
@@ -66,7 +64,15 @@ Hello! I'm **Deepak Singh**, currently working as an **OTT Hub Engineer** in the
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws,linux,ubuntu,docker,terraform&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=aws,linux,ubuntu&theme=dark"/>
+
+</div>
+
+### 🐳 Containers & Orchestration
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark"/>
 
 </div>
 
@@ -74,19 +80,19 @@ Hello! I'm **Deepak Singh**, currently working as an **OTT Hub Engineer** in the
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=jenkins,kubernetes,git,github,bash,python&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=jenkins,terraform,git,github,bash,python&theme=dark"/>
 
 </div>
 
-### 🌐 Networking & Monitoring
+### 📊 Monitoring & Observability
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nginx,prometheus,grafana&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=grafana,prometheus&theme=dark"/>
 
 </div>
 
-### 📺 Streaming Technologies
+### 🌐 Networking & Streaming
 
 <div align="center">
 
@@ -94,46 +100,44 @@ Hello! I'm **Deepak Singh**, currently working as an **OTT Hub Engineer** in the
 <img src="https://img.shields.io/badge/HLS-00A86B?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/RTMP-6A5ACD?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/UDP-FF8C00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AWS%20Elemental-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/CloudFront-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
 
 </div>
 
 ---
 
-<!-- CURRENT LEARNING -->
-
-## 📚 CURRENTLY LEARNING
+## 📚 CURRENT LEARNING ROADMAP
 
 | Technology | Learning Focus |
 |:---|:---|
-| ☁️ AWS | Cloud Infrastructure |
-| 🐧 Linux | System Administration |
-| 🐳 Docker | Containerization |
+| ☁️ AWS | EC2, S3, IAM, VPC |
+| 🐧 Linux | Commands & System Administration |
+| 🐳 Docker | Containers & Docker Compose |
 | ☸️ Kubernetes | Container Orchestration |
-| ⚙️ Jenkins | CI/CD Automation |
 | 🏗️ Terraform | Infrastructure as Code |
+| ⚙️ Jenkins | CI/CD Pipelines |
+| 📊 Grafana | Monitoring & Visualization |
 | 🌐 Networking | CCNA & Cloud Networking |
-| 💻 Bash | Shell Scripting |
+| 💻 Bash | Shell Scripting & Automation |
+| 🔧 Git & GitHub | Version Control |
 
 ---
 
-<!-- PROJECTS -->
+## 🚀 HANDS-ON PROJECTS
 
-## 🚀 FEATURED PROJECTS
+| Project | Description | Status |
+|:---|:---|:---|
+| 🐧 Linux Labs | Linux administration and commands | Learning |
+| 🌐 Networking Labs | Cisco Packet Tracer configurations | Practicing |
+| 🐳 Docker Projects | Containerization and deployment | Learning |
+| ☁️ AWS Cloud Labs | Cloud infrastructure practice | Learning |
+| ⚙️ Jenkins CI/CD | Automated build and deployment | Upcoming |
+| 🏗️ Terraform Labs | Infrastructure automation | Upcoming |
+| 📊 Monitoring Stack | Grafana and Prometheus | Upcoming |
 
-| Projects | Description |
-|:---|:---|
-| 🐳 Docker Projects | Containerization & Deployment |
-| ☁️ AWS Projects | Cloud Infrastructure Practice |
-| ⚙️ CI/CD Pipeline | Build & Deployment Automation |
-| 🐧 Linux Projects | System Administration |
-| 🌐 Networking Labs | Network Configuration & Troubleshooting |
-
-*More hands-on projects coming soon!*
+*Focused on building practical projects and documenting my learning journey.*
 
 ---
-
-<!-- GITHUB STATISTICS -->
 
 ## 📊 GITHUB ANALYTICS
 
@@ -145,55 +149,45 @@ Hello! I'm **Deepak Singh**, currently working as an **OTT Hub Engineer** in the
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=deepaksrt&theme=tokyonight&hide_border=true&ring=00D4FF&fire=00FFA3&currStreakLabel=00D4FF"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=deepaksrt&theme=tokyonight&hide_border=true&ring=00D4FF&fire=00FFA3&currStreakLabel=00D4FF"/>
 
 </div>
 
 ---
 
-<!-- CONTRIBUTION SNAKE ANIMATION -->
-
-## 🐍 MY GITHUB CONTRIBUTION GRAPH
+## 🐍 CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/deepaksrt/deepaksrt/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/deepaksrt/deepaksrt/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
 
 ---
-
-<!-- CONNECT -->
 
 ## 🤝 CONNECT WITH ME
 
 <div align="center">
 
 <a href="https://github.com/deepaksrt">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D4FF"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-<!-- FOOTER -->
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=3000&pause=1200&color=00FFA3&center=true&vCenter=true&width=600&lines=Keep+Learning+%E2%9A%A1+Keep+Building;Turning+Ideas+Into+Infrastructure;Thanks+For+Visiting+My+Profile!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=00FFA3&center=true&vCenter=true&width=650&lines=Keep+Learning+%E2%9A%A1+Keep+Building;Automate+Everything;Building+My+Cloud+%26+DevOps+Journey"/>
 
-<br/>
+### 💻 LEARN • BUILD • AUTOMATE • GROW
 
-### 💻 Learn • Build • Automate • Grow
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFA3,50:0077B6,100:090979&height=130&section=footer&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFA3,50:0077B6,100:090979&height=120&section=footer"/>
 
 </div>
-
-<!-- END OF PROFILE -->
-this is md code in github ,this is md file modify this ,where aws ,linux,docker,kubernetes,terrafom,grafana,ci/cd jenkins, logo pop up animation below my name in front and also made this code attractive
+```
