@@ -184,5 +184,3 @@ Hello! I'm **Deepak Singh**, currently working as an **OTT Hub Engineer** in the
 <!-- FOOTER -->
 
 <div align="center">
-
-<img src="https://readme-
