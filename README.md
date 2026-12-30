@@ -173,7 +173,7 @@ Hello! I'm **Deepak Singh**, currently working as an **OTT Hub Engineer** in the
 <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF"/>
 </a>
 
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/deepak-singh-998ba2351/">
 <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D4FF"/>
 </a>
 
